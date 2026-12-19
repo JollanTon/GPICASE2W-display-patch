@@ -1,6 +1,6 @@
 #############################################################
 # Boot loader configuration                                 #
-# This file can be modified to your needs                   #
+# Replace recalbox-user-config.txt with this file           #
 #############################################################
 
 disable_overscan=1
@@ -17,7 +17,7 @@ gpu_mem_512=256
 ###########################
  
 # Video 
-dtoverlay=dpi-pizero-gpicase 
+dtoverlay=dpi24
 display_rotate=0 
 overscan_left=0 
 overscan_right=0 
@@ -30,7 +30,6 @@ display_default_lcd=1
 dpi_group=2 
 dpi_mode=87 
 dpi_output_format=0x00016
-#hdmi_timings=320 0 28 18 28 480 0 2 2 4 0 0 0 60 0 32000000 6
 hdmi_timings=640 0 1 1 20 480 0 1 1 2 0 0 0 60 0 32000000 1
  
 # Audio 
