@@ -33,8 +33,7 @@ dpi_output_format=0x00016
 hdmi_timings=640 0 1 1 20 480 0 1 1 2 0 0 0 60 0 32000000 1
  
 # Audio 
-#dtoverlay=pwm-2chan,pin=18,func=2,pin2=19,func2=2 
-dtoverlay=pwm-audio-pizero-gpicase 
+dtoverlay=pwm-audio-pi-zero 
 disable_pvt=1 
 dtparam=audio=on 
 disable_audio_dither=1 
@@ -50,7 +49,7 @@ gpu_freq=500
 core_freq=500 
 sdram_freq=500 
 sdram_schmoo=0x02000020 
-over_voltage=6 (default) 
+over_voltage=6 
 sdram_over_voltage=2 
 
 # Shorten boot delay 
